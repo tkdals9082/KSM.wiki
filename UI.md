@@ -1,1 +1,1 @@
-## [ButtonDropdown] — Dropdown with Button items<br />
+## [ButtonDropdown] — Dropdown with Button items
